@@ -1,0 +1,12 @@
+-r requirements.in
+
+# Testing
+pytest
+pytest-cov
+httpx
+
+# Code quality
+ruff
+
+# Dependency locking
+pip-tools

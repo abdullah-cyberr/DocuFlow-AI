@@ -1,0 +1,31 @@
+﻿# Web framework
+fastapi
+uvicorn[standard]
+
+# Database and migrations
+sqlalchemy
+pg8000
+alembic
+
+# Validation and configuration
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+python-multipart
+
+# AI providers
+openai
+google-genai
+
+# Document generation and processing
+python-docx
+docxtpl
+reportlab
+pymupdf
+pypdf
+
+# Authentication and password security
+PyJWT[crypto]
+pwdlib[argon2]
+
